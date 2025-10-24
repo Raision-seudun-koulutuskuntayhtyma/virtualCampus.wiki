@@ -17,5 +17,5 @@ sudo sh webmin-setup-repo.sh
 Varsinainen asennus tehdään komennolla
 
 ```shell
-apt-get install --install-recommends webmin usermin
+sudo apt-get install --install-recommends webmin usermin
 ```
