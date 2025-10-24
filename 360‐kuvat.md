@@ -9,4 +9,4 @@ Kuvat viedään haluttuun hakemistoon seuraavilla asetuksilla:
 
 <img width="405" height="562" alt="image" src="https://github.com/user-attachments/assets/0c655b13-3356-4dc1-bdd8-d7d2e3512b5c" />
 
-_Valitse tyypiksi 360 Foto (1) ja valitse kansio, johon kuvat tallennetaan (2). Tyyppinä pitäisi olla oletuksena Merged Photo (3). Kuvan voi muuntaa välittömästi (Export) tai lisätä sen jonoon (Queue), jolloin muunnoksen voi tehdä myöhemmin (4)._
+_Valitse tyypiksi 360 Foto (1) ja valitse kansio, johon kuvat tallennetaan (2). Tyyppinä pitäisi olla oletuksena Merged Photo (3). Kuvan voi muuntaa välittömästi (Start Export) tai lisätä sen jonoon (Add to Queue), jolloin muunnoksen voi tehdä myöhemmin (4)._
